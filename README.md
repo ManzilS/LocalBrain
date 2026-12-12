@@ -2,6 +2,7 @@
 
 **A local document ingestion and retrieval service. It watches folders, parses and chunks files, stores them in SQLite + LanceDB + Kuzu, and serves keyword and hybrid (BM25 + vector + graph) search over a FastAPI API.**
 
+[![tests](https://github.com/ManzilS/LocalBrain/actions/workflows/tests.yml/badge.svg)](https://github.com/ManzilS/LocalBrain/actions/workflows/tests.yml)
 [![Python](https://img.shields.io/badge/python-3.12+-blue.svg)]()
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Status](https://img.shields.io/badge/status-active%20development-orange.svg)]()
